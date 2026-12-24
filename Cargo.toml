@@ -1,0 +1,20 @@
+[package]
+name = "filefinder"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Fast, multithreaded file/directory name finder (fd/Everything-style), written in Rust from scratch"
+license = "MIT"
+repository = "https://github.com/sudoDaniel-404/filefinder-rs"
+readme = "README.md"
+
+[[bin]]
+name = "ff"
+path = "src/main.rs"
+
+[dependencies]
+regex = "1"
+
+[profile.release]
+lto = true
+strip = true
